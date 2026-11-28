@@ -1,0 +1,39 @@
+{
+ "id": "./",
+ "name": "নীতিকথা – MH Academy | স্টোরিবুক",
+ "short_name": "নীতিকথা",
+ "description": "নীতিকথা: MH Academy-র ইসলামি নীতিকথা ও শিক্ষণীয় গল্পের স্টোরিবুক অ্যাপ। ২০টি গল্প ছবিসহ পড়ুন বিনামূল্যে, অফলাইনেও।",
+ "start_url": "./?source=pwa",
+ "scope": "./",
+ "display": "standalone",
+ "orientation": "portrait",
+ "background_color": "#f3ead7",
+ "theme_color": "#2f4a3a",
+ "lang": "bn",
+ "dir": "ltr",
+ "categories": [
+  "education",
+  "books",
+  "lifestyle"
+ ],
+ "icons": [
+  {
+   "src": "logo.svg",
+   "sizes": "any",
+   "type": "image/svg+xml",
+   "purpose": "any"
+  },
+  {
+   "src": "https://moral-stories-mh.vercel.app/icons/icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "https://moral-stories-mh.vercel.app/icons/icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "any"
+  }
+ ]
+}
